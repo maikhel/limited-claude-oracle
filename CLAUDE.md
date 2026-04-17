@@ -1,4 +1,4 @@
-# MTG Intelligence - Knowledge Base
+# Limited Claude Oracle - Knowledge Base
 
 This is a Magic: The Gathering limited (Draft & Sealed) knowledge base.
 
