@@ -1,0 +1,410 @@
+[
+  {
+    "name": "Ajani's Response",
+    "mana_cost": "{4}{W}",
+    "cmc": 5.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This spell costs {3} less to cast if it targets a tapped creature. // Destroy target creature.",
+    "keywords": []
+  },
+  {
+    "name": "Antiquities on the Loose",
+    "mana_cost": "{1}{W}{W}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create two 2/2 red and white Spirit creature tokens. Then if this spell was cast from anywhere other than your hand, put a +1/+1 counter on each Spirit you control. // Flashback {4}{W}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Ascendant Dustspeaker",
+    "mana_cost": "{4}{W}",
+    "cmc": 5.0,
+    "type_line": "Creature — Orc Cleric",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Flying // When this creature enters, put a +1/+1 counter on another target creature you control. // At the beginning of combat on your turn, exile up to one target card from a graveyard.",
+    "keywords": [
+      "Flying"
+    ]
+  },
+  {
+    "name": "Daydream",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Exile target creature you control, then return that card to the battlefield under its owner's control with a +1/+1 counter on it. // Flashback {2}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Dig Site Inventory",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Put a +1/+1 counter on target creature you control. It gains vigilance until end of turn. // Flashback {W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Eager Glyphmage",
+    "mana_cost": "{3}{W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Cat Cleric",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "When this creature enters, create a 1/1 white and black Inkling creature token with flying.",
+    "keywords": []
+  },
+  {
+    "name": "Elite Interceptor // Rejoinder",
+    "mana_cost": "{W} // {1}{W}",
+    "cmc": 1.0,
+    "type_line": "Creature — Human Wizard // Sorcery",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "2",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // You may tap or untap target creature. // Draw a card.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Emeritus of Truce // Swords to Plowshares",
+    "mana_cost": "{1}{W}{W} // {W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Cat Cleric // Instant",
+    "rarity": "mythic",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "When this creature enters, target player creates a 1/1 white and black Inkling creature token with flying. Then if an opponent controls more creatures than you, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Exile target creature. Its controller gains life equal to its power.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Ennis, Debate Moderator",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Human Cleric",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "When Ennis enters, exile up to one other target creature you control. Return that card to the battlefield under its owner's control at the beginning of the next end step. // At the beginning of your end step, if one or more cards were put into exile this turn, put a +1/+1 counter on Ennis.",
+    "keywords": []
+  },
+  {
+    "name": "Erode",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+    "keywords": []
+  },
+  {
+    "name": "Graduation Day",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Enchantment",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Repartee — Whenever you cast an instant or sorcery spell that targets a creature, put a +1/+1 counter on target creature you control.",
+    "keywords": [
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Group Project",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create a 2/2 red and white Spirit creature token. // Flashback—Tap three untapped creatures you control. (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Harsh Annotation",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Destroy target creature. Its controller creates a 1/1 white and black Inkling creature token with flying.",
+    "keywords": []
+  },
+  {
+    "name": "Honorbound Page // Forum's Favor",
+    "mana_cost": "{3}{W} // {W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Cat Cleric // Sorcery",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "First strike // This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Target creature gets +1/+0 and gains flying until end of turn.",
+    "keywords": [
+      "First strike",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Informed Inkwright",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Wizard",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Vigilance // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, create a 1/1 white and black Inkling creature token with flying.",
+    "keywords": [
+      "Vigilance",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Inkshape Demonstrator",
+    "mana_cost": "{3}{W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Elephant Cleric",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.) // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, this creature gets +1/+0 and gains lifelink until end of turn.",
+    "keywords": [
+      "Ward",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Interjection",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature gets +2/+2 and gains first strike until end of turn.",
+    "keywords": []
+  },
+  {
+    "name": "Joined Researchers // Secret Rendezvous",
+    "mana_cost": "{1}{W} // {1}{W}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Cleric Wizard // Sorcery",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "First strike // At the beginning of each end step, if an opponent has more cards in hand than you, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // You and target opponent each draw three cards.",
+    "keywords": [
+      "First strike",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Owlin Historian",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Bird Cleric",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Flying // When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.) // Whenever one or more cards leave your graveyard, this creature gets +1/+1 until end of turn.",
+    "keywords": [
+      "Flying",
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Practiced Offense",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Put a +1/+1 counter on each creature target player controls. Target creature gains your choice of double strike or lifelink until end of turn. // Flashback {1}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Primary Research",
+    "mana_cost": "{4}{W}",
+    "cmc": 5.0,
+    "type_line": "Enchantment",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "When this enchantment enters, return target nonland permanent card with mana value 3 or less from your graveyard to the battlefield. // At the beginning of your end step, if a card left your graveyard this turn, draw a card.",
+    "keywords": []
+  },
+  {
+    "name": "Quill-Blade Laureate // Twofold Intent",
+    "mana_cost": "{1}{W} // {1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Cleric // Sorcery",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Double strike // This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Target creature gets +1/+0 and gains double strike until end of turn.",
+    "keywords": [
+      "Prepared",
+      "Double strike"
+    ]
+  },
+  {
+    "name": "Rapier Wit",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Tap target creature. If it's your turn, put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.) // Draw a card.",
+    "keywords": []
+  },
+  {
+    "name": "Rehearsed Debater",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Djinn Bard",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Vigilance // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, this creature gets +1/+1 until end of turn.",
+    "keywords": [
+      "Vigilance",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Restoration Seminar",
+    "mana_cost": "{5}{W}{W}",
+    "cmc": 7.0,
+    "type_line": "Sorcery — Lesson",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Return target nonland permanent card from your graveyard to the battlefield. // Paradigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",
+    "keywords": [
+      "Paradigm"
+    ]
+  },
+  {
+    "name": "Shattered Acolyte",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Dwarf Warlock",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Lifelink // {1}, Sacrifice this creature: Destroy target artifact or enchantment.",
+    "keywords": [
+      "Lifelink"
+    ]
+  },
+  {
+    "name": "Soaring Stoneglider",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elephant Cleric",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "3",
+    "oracle_text": "As an additional cost to cast this spell, exile two cards from your graveyard or pay {1}{W}. // Flying, vigilance",
+    "keywords": [
+      "Flying",
+      "Vigilance"
+    ]
+  },
+  {
+    "name": "Spiritcall Enthusiast // Scrollboost",
+    "mana_cost": "{2}{W} // {1}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Cat Cleric // Sorcery",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Whenever one or more tokens you control enter, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // One or two target creatures each get +2/+2 until end of turn.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Stand Up for Yourself",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Destroy target creature with power 3 or greater.",
+    "keywords": []
+  },
+  {
+    "name": "Stirring Hopesinger",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Bird Bard",
+    "rarity": "rare",
+    "power": "1",
+    "toughness": "3",
+    "oracle_text": "Flying, lifelink // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, put a +1/+1 counter on each creature you control.",
+    "keywords": [
+      "Flying",
+      "Lifelink",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Stone Docent",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Spirit Chimera",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "1",
+    "oracle_text": "{W}, Exile this card from your graveyard: You gain 2 life. Surveil 1. Activate only as a sorcery. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Summoned Dromedary",
+    "mana_cost": "{3}{W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Spirit Camel",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "3",
+    "oracle_text": "Vigilance // {1}{W}: Return this card from your graveyard to your hand. Activate only as a sorcery.",
+    "keywords": [
+      "Vigilance"
+    ]
+  }
+]

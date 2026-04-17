@@ -1,0 +1,428 @@
+[
+  {
+    "name": "Adventurous Eater // Have a Bite",
+    "mana_cost": "{2}{B} // {B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Warlock // Sorcery",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "2",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Put a +1/+1 counter on target creature. You gain 1 life.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Arcane Omens",
+    "mana_cost": "{4}{B}",
+    "cmc": 5.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Converge — Target player discards X cards, where X is the number of colors of mana spent to cast this spell.",
+    "keywords": [
+      "Converge"
+    ]
+  },
+  {
+    "name": "Arnyn, Deathbloom Botanist",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Vampire Druid",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Deathtouch // Whenever a creature you control with power or toughness 1 or less dies, target opponent loses 2 life and you gain 2 life.",
+    "keywords": [
+      "Deathtouch"
+    ]
+  },
+  {
+    "name": "Burrog Banemaker",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Creature — Frog Warlock",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Deathtouch // {1}{B}: This creature gets +1/+1 until end of turn.",
+    "keywords": [
+      "Deathtouch"
+    ]
+  },
+  {
+    "name": "Cheerful Osteomancer // Raise Dead",
+    "mana_cost": "{3}{B} // {B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Orc Warlock // Sorcery",
+    "rarity": "common",
+    "power": "4",
+    "toughness": "2",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Return target creature card from your graveyard to your hand.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Cost of Brilliance",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target player draws two cards and loses 2 life. Put a +1/+1 counter on up to one target creature.",
+    "keywords": []
+  },
+  {
+    "name": "Decorum Dissertation",
+    "mana_cost": "{3}{B}{B}",
+    "cmc": 5.0,
+    "type_line": "Sorcery — Lesson",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target player draws two cards and loses 2 life. // Paradigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",
+    "keywords": [
+      "Paradigm"
+    ]
+  },
+  {
+    "name": "Dissection Practice",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target opponent loses 1 life and you gain 1 life. // Up to one target creature gets +1/+1 until end of turn. // Up to one target creature gets -1/-1 until end of turn.",
+    "keywords": []
+  },
+  {
+    "name": "Emeritus of Woe // Demonic Tutor",
+    "mana_cost": "{3}{B} // {1}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Vampire Warlock // Sorcery",
+    "rarity": "mythic",
+    "power": "5",
+    "toughness": "4",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // At the beginning of your end step, if two or more creatures died this turn, this creature becomes prepared. // Search your library for a card, put that card into your hand, then shuffle.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "End of the Hunt",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target opponent exiles a creature or planeswalker they control with the highest mana value among creatures and planeswalkers they control.",
+    "keywords": []
+  },
+  {
+    "name": "Eternal Student",
+    "mana_cost": "{3}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Zombie Warlock",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "2",
+    "oracle_text": "{1}{B}, Exile this card from your graveyard: Create two 1/1 white and black Inkling creature tokens with flying.",
+    "keywords": []
+  },
+  {
+    "name": "Foolish Fate",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Destroy target creature. // Infusion — If you gained life this turn, that creature's controller loses 3 life.",
+    "keywords": [
+      "Infusion"
+    ]
+  },
+  {
+    "name": "Forum Necroscribe",
+    "mana_cost": "{5}{B}",
+    "cmc": 6.0,
+    "type_line": "Creature — Troll Warlock",
+    "rarity": "uncommon",
+    "power": "5",
+    "toughness": "4",
+    "oracle_text": "Ward—Discard a card. // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, return target creature card from your graveyard to the battlefield.",
+    "keywords": [
+      "Ward",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Grave Researcher // Reanimate",
+    "mana_cost": "{2}{B} // {B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Troll Warlock // Sorcery",
+    "rarity": "rare",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "At the beginning of your upkeep, surveil 1. Then if there are three or more creature cards in your graveyard, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to that card's mana value.",
+    "keywords": [
+      "Surveil",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Last Gasp",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature gets -3/-3 until end of turn.",
+    "keywords": []
+  },
+  {
+    "name": "Lecturing Scornmage",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Creature — Human Warlock",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Repartee — Whenever you cast an instant or sorcery spell that targets a creature, put a +1/+1 counter on this creature.",
+    "keywords": [
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Leech Collector // Bloodletting",
+    "mana_cost": "{1}{B} // {B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Warlock // Sorcery",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Whenever you gain life for the first time each turn, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Each opponent loses 2 life.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Masterful Flourish",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature you control gets +1/+0 and gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+    "keywords": []
+  },
+  {
+    "name": "Melancholic Poet",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Elf Bard",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Repartee — Whenever you cast an instant or sorcery spell that targets a creature, each opponent loses 1 life and you gain 1 life.",
+    "keywords": [
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Moseo, Vein's New Dean",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Bird Skeleton Warlock",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "1",
+    "oracle_text": "Flying // When Moseo enters, create a 1/1 black and green Pest creature token with \"Whenever this token attacks, you gain 1 life.\" // Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",
+    "keywords": [
+      "Infusion",
+      "Flying"
+    ]
+  },
+  {
+    "name": "Poisoner's Apprentice",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Orc Warlock",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Infusion — When this creature enters, target creature an opponent controls gets -4/-4 until end of turn if you gained life this turn.",
+    "keywords": [
+      "Infusion"
+    ]
+  },
+  {
+    "name": "Postmortem Professor",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Zombie Warlock",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "This creature can't block. // Whenever this creature attacks, each opponent loses 1 life and you gain 1 life. // {1}{B}, Exile an instant or sorcery card from your graveyard: Return this card from your graveyard to the battlefield.",
+    "keywords": []
+  },
+  {
+    "name": "Pox Plague",
+    "mana_cost": "{B}{B}{B}{B}{B}",
+    "cmc": 5.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Each player loses half their life, then discards half the cards in their hand, then sacrifices half the permanents they control of their choice. Round down each time.",
+    "keywords": []
+  },
+  {
+    "name": "Pull from the Grave",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Return up to two target creature cards from your graveyard to your hand. You gain 2 life.",
+    "keywords": []
+  },
+  {
+    "name": "Rabid Attack",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Until end of turn, any number of target creatures you control each get +1/+0 and gain \"When this creature dies, draw a card.\"",
+    "keywords": []
+  },
+  {
+    "name": "Ral Zarek, Guest Lecturer",
+    "mana_cost": "{1}{B}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Planeswalker — Ral",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "+1: Surveil 2. // −1: Any number of target players each discard a card. // −2: Return target creature card with mana value 3 or less from your graveyard to the battlefield. // −7: Flip five coins. Target opponent skips their next X turns, where X is the number of coins that came up heads.",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Scathing Shadelock // Venomous Words",
+    "mana_cost": "{4}{B} // {B}",
+    "cmc": 5.0,
+    "type_line": "Creature — Snake Warlock // Sorcery",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "6",
+    "oracle_text": "At the beginning of your first main phase, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Target creature you control gets +2/+0 and gains deathtouch until end of turn.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Scheming Silvertongue // Sign in Blood",
+    "mana_cost": "{1}{B} // {B}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Vampire Warlock // Sorcery",
+    "rarity": "rare",
+    "power": "1",
+    "toughness": "3",
+    "oracle_text": "Flying, lifelink // At the beginning of your second main phase, if you gained 2 or more life this turn, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Target player draws two cards and loses 2 life.",
+    "keywords": [
+      "Flying",
+      "Lifelink",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Send in the Pest",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Each opponent discards a card. You create a 1/1 black and green Pest creature token with \"Whenever this token attacks, you gain 1 life.\"",
+    "keywords": []
+  },
+  {
+    "name": "Sneering Shadewriter",
+    "mana_cost": "{4}{B}",
+    "cmc": 5.0,
+    "type_line": "Creature — Vampire Warlock",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Flying // When this creature enters, each opponent loses 2 life and you gain 2 life.",
+    "keywords": [
+      "Flying"
+    ]
+  },
+  {
+    "name": "Tragedy Feaster",
+    "mana_cost": "{2}{B}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Demon",
+    "rarity": "rare",
+    "power": "7",
+    "toughness": "6",
+    "oracle_text": "Trample // Ward—Discard a card. // Infusion — At the beginning of your end step, sacrifice a permanent unless you gained life this turn.",
+    "keywords": [
+      "Infusion",
+      "Trample",
+      "Ward"
+    ]
+  },
+  {
+    "name": "Ulna Alley Shopkeep",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Goblin Warlock",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.) // Infusion — This creature gets +2/+0 as long as you gained life this turn.",
+    "keywords": [
+      "Infusion",
+      "Menace"
+    ]
+  },
+  {
+    "name": "Wander Off",
+    "mana_cost": "{3}{B}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Exile target creature.",
+    "keywords": []
+  },
+  {
+    "name": "Withering Curse",
+    "mana_cost": "{1}{B}{B}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "All creatures get -2/-2 until end of turn. // Infusion — If you gained life this turn, destroy all creatures instead.",
+    "keywords": [
+      "Infusion"
+    ]
+  }
+]

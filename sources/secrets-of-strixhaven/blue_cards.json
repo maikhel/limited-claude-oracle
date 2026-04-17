@@ -1,0 +1,420 @@
+[
+  {
+    "name": "Banishing Betrayal",
+    "mana_cost": "{1}{U}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Return target nonland permanent to its owner's hand. Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Brush Off",
+    "mana_cost": "{2}{U}{U}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This spell costs {1}{U} less to cast if it targets an instant or sorcery spell. // Counter target spell.",
+    "keywords": []
+  },
+  {
+    "name": "Campus Composer // Aqueous Aria",
+    "mana_cost": "{3}{U} // {4}{U}",
+    "cmc": 4.0,
+    "type_line": "Creature — Merfolk Bard // Sorcery",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Ward {2} // This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Create a 3/3 blue and red Elemental creature token with flying.",
+    "keywords": [
+      "Prepared",
+      "Ward"
+    ]
+  },
+  {
+    "name": "Chase Inspiration",
+    "mana_cost": "{U}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature you control gets +0/+3 and gains hexproof until end of turn. (It can't be the target of spells or abilities your opponents control.)",
+    "keywords": []
+  },
+  {
+    "name": "Deluge Virtuoso",
+    "mana_cost": "{2}{U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Wizard",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "When this creature enters, tap target creature an opponent controls and put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.) // Opus — Whenever you cast an instant or sorcery spell, this creature gets +1/+1 until end of turn. If five or more mana was spent to cast that spell, this creature gets +2/+2 until end of turn instead.",
+    "keywords": [
+      "Opus"
+    ]
+  },
+  {
+    "name": "Divergent Equation",
+    "mana_cost": "{X}{X}{U}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Return up to X target instant and/or sorcery cards from your graveyard to your hand. // Exile Divergent Equation.",
+    "keywords": []
+  },
+  {
+    "name": "Echocasting Symposium",
+    "mana_cost": "{4}{U}{U}",
+    "cmc": 6.0,
+    "type_line": "Sorcery — Lesson",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target player creates a token that's a copy of target creature you control. // Paradigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",
+    "keywords": [
+      "Paradigm"
+    ]
+  },
+  {
+    "name": "Emeritus of Ideation // Ancestral Recall",
+    "mana_cost": "{3}{U}{U} // {U}",
+    "cmc": 5.0,
+    "type_line": "Creature — Human Wizard // Instant",
+    "rarity": "mythic",
+    "power": "5",
+    "toughness": "5",
+    "oracle_text": "Flying, ward {2} // This creature enters prepared. // Whenever this creature attacks, you may exile eight cards from your graveyard. If you do, this creature becomes prepared. // Target player draws three cards.",
+    "keywords": [
+      "Flying",
+      "Prepared",
+      "Ward"
+    ]
+  },
+  {
+    "name": "Encouraging Aviator // Jump",
+    "mana_cost": "{2}{U} // {U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Bird Wizard // Instant",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Flying // Whenever this creature attacks, it becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Target creature gains flying until end of turn.",
+    "keywords": [
+      "Flying",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Essence Scatter",
+    "mana_cost": "{1}{U}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Counter target creature spell.",
+    "keywords": []
+  },
+  {
+    "name": "Exhibition Tidecaller",
+    "mana_cost": "{U}",
+    "cmc": 1.0,
+    "type_line": "Creature — Djinn Wizard",
+    "rarity": "rare",
+    "power": "0",
+    "toughness": "2",
+    "oracle_text": "Opus — Whenever you cast an instant or sorcery spell, target player mills three cards. If five or more mana was spent to cast that spell, that player mills ten cards instead.",
+    "keywords": [
+      "Mill",
+      "Opus"
+    ]
+  },
+  {
+    "name": "Flow State",
+    "mana_cost": "{1}{U}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. If there is an instant card and a sorcery card in your graveyard, instead put two of them into your hand and the rest on the bottom of your library in any order.",
+    "keywords": []
+  },
+  {
+    "name": "Fractal Anomaly",
+    "mana_cost": "{U}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create a 0/0 green and blue Fractal creature token and put X +1/+1 counters on it, where X is the number of cards you've drawn this turn.",
+    "keywords": []
+  },
+  {
+    "name": "Fractalize",
+    "mana_cost": "{X}{U}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Until end of turn, target creature becomes a green and blue Fractal with base power and toughness each equal to X plus 1. (It loses all other colors and creature types.)",
+    "keywords": []
+  },
+  {
+    "name": "Harmonized Trio // Brainstorm",
+    "mana_cost": "{U} // {U}",
+    "cmc": 1.0,
+    "type_line": "Creature — Merfolk Bard Wizard // Instant",
+    "rarity": "rare",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "{T}, Tap two untapped creatures you control: This creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Draw three cards, then put two cards from your hand on top of your library in any order.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Homesickness",
+    "mana_cost": "{4}{U}{U}",
+    "cmc": 6.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target player draws two cards. Tap up to two target creatures. Put a stun counter on each of them. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+    "keywords": []
+  },
+  {
+    "name": "Hydro-Channeler",
+    "mana_cost": "{1}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Merfolk Wizard",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "3",
+    "oracle_text": "{T}: Add {U}. Spend this mana only to cast an instant or sorcery spell. // {1}, {T}: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.",
+    "keywords": []
+  },
+  {
+    "name": "Jadzi, Steward of Fate // Oracle's Gift",
+    "mana_cost": "{2}{U} // {X}{X}{U}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Wizard // Sorcery",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "4",
+    "oracle_text": "Jadzi enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // When Jadzi enters, draw two cards, then discard two cards. // Create X 0/0 green and blue Fractal creature tokens, then put X +1/+1 counters on each Fractal you control.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Landscape Painter // Vibrant Idea",
+    "mana_cost": "{1}{U} // {4}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Merfolk Wizard // Sorcery",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "1",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Draw two cards.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Mana Sculpt",
+    "mana_cost": "{1}{U}{U}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Counter target spell. If you control a Wizard, add an amount of {C} equal to the amount of mana spent to cast that spell at the beginning of your next main phase.",
+    "keywords": []
+  },
+  {
+    "name": "Mathemagics",
+    "mana_cost": "{X}{X}{U}{U}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target player draws 2ˣ cards. (2º = 1, 2¹ = 2, 2² = 4, 2³ = 8, 2⁴ = 16, 2⁵ = 32, and so on.)",
+    "keywords": []
+  },
+  {
+    "name": "Matterbending Mage",
+    "mana_cost": "{2}{U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Wizard",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "When this creature enters, return up to one other target creature to its owner's hand. // Whenever you cast a spell with {X} in its mana cost, this creature can't be blocked this turn.",
+    "keywords": []
+  },
+  {
+    "name": "Muse Seeker",
+    "mana_cost": "{1}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Elf Wizard",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "2",
+    "oracle_text": "Opus — Whenever you cast an instant or sorcery spell, draw a card. Then discard a card unless five or more mana was spent to cast that spell.",
+    "keywords": [
+      "Opus"
+    ]
+  },
+  {
+    "name": "Muse's Encouragement",
+    "mana_cost": "{4}{U}",
+    "cmc": 5.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create a 3/3 blue and red Elemental creature token with flying. // Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Orysa, Tide Choreographer",
+    "mana_cost": "{4}{U}",
+    "cmc": 5.0,
+    "type_line": "Legendary Creature — Merfolk Bard",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "This spell costs {3} less to cast if creatures you control have total toughness 10 or greater. // When Orysa enters, draw two cards.",
+    "keywords": []
+  },
+  {
+    "name": "Pensive Professor",
+    "mana_cost": "{1}{U}{U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Wizard",
+    "rarity": "rare",
+    "power": "0",
+    "toughness": "2",
+    "oracle_text": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // Whenever one or more +1/+1 counters are put on this creature, draw a card.",
+    "keywords": [
+      "Increment"
+    ]
+  },
+  {
+    "name": "Procrastinate",
+    "mana_cost": "{X}{U}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Tap target creature. Put twice X stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+    "keywords": []
+  },
+  {
+    "name": "Quick Study",
+    "mana_cost": "{2}{U}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Draw two cards.",
+    "keywords": []
+  },
+  {
+    "name": "Run Behind",
+    "mana_cost": "{3}{U}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This spell costs {1} less to cast if it targets an attacking creature. // Target creature's owner puts it on their choice of the top or bottom of their library.",
+    "keywords": []
+  },
+  {
+    "name": "Skycoach Conductor // All Aboard",
+    "mana_cost": "{2}{U} // {U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Bird Pilot // Instant",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Flash // Flying, vigilance // This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Exile target non-Pilot creature you control, then return that card to the battlefield under its owner's control.",
+    "keywords": [
+      "Flying",
+      "Vigilance",
+      "Prepared",
+      "Flash"
+    ]
+  },
+  {
+    "name": "Spellbook Seeker // Careful Study",
+    "mana_cost": "{3}{U} // {U}",
+    "cmc": 4.0,
+    "type_line": "Creature — Bird Wizard // Sorcery",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Flying // This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Draw two cards, then discard two cards.",
+    "keywords": [
+      "Flying",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Tester of the Tangential",
+    "mana_cost": "{1}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Djinn Wizard",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // At the beginning of combat on your turn, you may pay {X}. When you do, move X +1/+1 counters from this creature onto another target creature.",
+    "keywords": [
+      "Increment"
+    ]
+  },
+  {
+    "name": "Textbook Tabulator",
+    "mana_cost": "{2}{U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Frog Wizard",
+    "rarity": "common",
+    "power": "0",
+    "toughness": "3",
+    "oracle_text": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+    "keywords": [
+      "Surveil",
+      "Increment"
+    ]
+  },
+  {
+    "name": "Wisdom of Ages",
+    "mana_cost": "{4}{U}{U}{U}",
+    "cmc": 7.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Return all instant and sorcery cards from your graveyard to your hand. You have no maximum hand size for the rest of the game. // Exile Wisdom of Ages.",
+    "keywords": []
+  }
+]

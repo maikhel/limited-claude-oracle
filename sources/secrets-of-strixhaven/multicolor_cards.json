@@ -1,0 +1,944 @@
+[
+  {
+    "name": "Abigale, Poet Laureate // Heroic Stanza",
+    "mana_cost": "{1}{W}{B} // {1}{W/B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Bird Bard // Sorcery",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Flying // Whenever you cast a creature spell, Abigale becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Put a +1/+1 counter on target creature.",
+    "keywords": [
+      "Flying",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Conciliator's Duelist",
+    "mana_cost": "{W}{W}{B}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Kor Warlock",
+    "rarity": "rare",
+    "power": "4",
+    "toughness": "3",
+    "oracle_text": "When this creature enters, draw a card. Each player loses 1 life. // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, exile up to one target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.",
+    "keywords": [
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Fix What's Broken",
+    "mana_cost": "{2}{W}{B}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "As an additional cost to cast this spell, pay X life. // Return each artifact and creature card with mana value X from your graveyard to the battlefield.",
+    "keywords": []
+  },
+  {
+    "name": "Imperious Inkmage",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Orc Warlock",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Vigilance // When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+    "keywords": [
+      "Surveil",
+      "Vigilance"
+    ]
+  },
+  {
+    "name": "Inkling Mascot",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Inkling Cat",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Repartee — Whenever you cast an instant or sorcery spell that targets a creature, this creature gains flying until end of turn. Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Killian's Confidence",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature gets +1/+1 until end of turn. Draw a card. // Whenever one or more creatures you control deal combat damage to a player, you may pay {W/B}. If you do, return this card from your graveyard to your hand.",
+    "keywords": []
+  },
+  {
+    "name": "Moment of Reckoning",
+    "mana_cost": "{3}{W}{W}{B}{B}",
+    "cmc": 7.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose up to four. You may choose the same mode more than once. // • Destroy target nonland permanent. // • Return target nonland permanent card from your graveyard to the battlefield.",
+    "keywords": []
+  },
+  {
+    "name": "Nita, Forum Conciliator",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Advisor",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Whenever you cast a spell you don't own, put a +1/+1 counter on each creature you control. // {2}, Sacrifice another creature: Exile target instant or sorcery card from an opponent's graveyard. You may cast it this turn, and mana of any type can be spent to cast that spell. If that spell would be put into a graveyard, exile it instead. Activate only as a sorcery.",
+    "keywords": []
+  },
+  {
+    "name": "Render Speechless",
+    "mana_cost": "{2}{W}{B}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target opponent reveals their hand. You choose a nonland card from it. That player discards that card. // Put two +1/+1 counters on up to one target creature.",
+    "keywords": []
+  },
+  {
+    "name": "Scolding Administrator",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Dwarf Cleric",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.) // Repartee — Whenever you cast an instant or sorcery spell that targets a creature, put a +1/+1 counter on this creature. // When this creature dies, if it had counters on it, put those counters on up to one target creature.",
+    "keywords": [
+      "Menace",
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Silverquill Charm",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Put two +1/+1 counters on target creature. // • Exile target creature with power 2 or less. // • Each opponent loses 3 life and you gain 3 life.",
+    "keywords": []
+  },
+  {
+    "name": "Silverquill, the Disputant",
+    "mana_cost": "{2}{W}{B}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Elder Dragon",
+    "rarity": "mythic",
+    "power": "4",
+    "toughness": "4",
+    "oracle_text": "Flying, vigilance // Each instant and sorcery spell you cast has casualty 1. (As you cast that spell, you may sacrifice a creature with power 1 or greater. When you do, copy the spell and you may choose new targets for the copy.)",
+    "keywords": [
+      "Flying",
+      "Vigilance"
+    ]
+  },
+  {
+    "name": "Snooping Page",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Cleric",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Repartee — Whenever you cast an instant or sorcery spell that targets a creature, this creature can't be blocked this turn. // Whenever this creature deals combat damage to a player, you draw a card and lose 1 life.",
+    "keywords": [
+      "Repartee"
+    ]
+  },
+  {
+    "name": "Social Snub",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "When you cast this spell while you control a creature, you may copy this spell. // Each player sacrifices a creature of their choice. Each opponent loses 1 life and you gain 1 life.",
+    "keywords": []
+  },
+  {
+    "name": "Stirring Honormancer",
+    "mana_cost": "{2}{W}{W/B}{B}",
+    "cmc": 5.0,
+    "type_line": "Creature — Rhino Bard",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "5",
+    "oracle_text": "When this creature enters, look at the top X cards of your library, where X is the number of creatures you control. Put one of those cards into your hand and the rest into your graveyard.",
+    "keywords": []
+  },
+  {
+    "name": "Abstract Paintmage",
+    "mana_cost": "{U}{U/R}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Djinn Sorcerer",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "At the beginning of your first main phase, add {U}{R}. Spend this mana only to cast instant and sorcery spells.",
+    "keywords": []
+  },
+  {
+    "name": "Colorstorm Stallion",
+    "mana_cost": "{1}{U}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elemental Horse",
+    "rarity": "rare",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Ward {1}, haste // Opus — Whenever you cast an instant or sorcery spell, this creature gets +1/+1 until end of turn. If five or more mana was spent to cast that spell, create a token that's a copy of this creature.",
+    "keywords": [
+      "Haste",
+      "Ward",
+      "Opus"
+    ]
+  },
+  {
+    "name": "Elemental Mascot",
+    "mana_cost": "{1}{U}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elemental Bird",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "4",
+    "oracle_text": "Flying, vigilance // Opus — Whenever you cast an instant or sorcery spell, this creature gets +1/+0 until end of turn. If five or more mana was spent to cast that spell, exile the top card of your library. You may play that card until the end of your next turn.",
+    "keywords": [
+      "Flying",
+      "Vigilance",
+      "Opus"
+    ]
+  },
+  {
+    "name": "Prismari Charm",
+    "mana_cost": "{U}{R}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Surveil 2, then draw a card. // • Prismari Charm deals 1 damage to each of one or two targets. // • Return target nonland permanent to its owner's hand.",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Prismari, the Inspiration",
+    "mana_cost": "{5}{U}{R}",
+    "cmc": 7.0,
+    "type_line": "Legendary Creature — Elder Dragon",
+    "rarity": "mythic",
+    "power": "7",
+    "toughness": "7",
+    "oracle_text": "Flying // Ward—Pay 5 life. // Instant and sorcery spells you cast have storm. (Whenever you cast an instant or sorcery spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)",
+    "keywords": [
+      "Flying",
+      "Ward"
+    ]
+  },
+  {
+    "name": "Rapturous Moment",
+    "mana_cost": "{4}{U}{R}",
+    "cmc": 6.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Draw three cards, then discard two cards. Add {U}{U}{R}{R}{R}.",
+    "keywords": []
+  },
+  {
+    "name": "Resonating Lute",
+    "mana_cost": "{2}{U}{R}",
+    "cmc": 4.0,
+    "type_line": "Artifact",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Lands you control have \"{T}: Add two mana of any one color. Spend this mana only to cast instant and sorcery spells.\" // {T}: Draw a card. Activate only if you have seven or more cards in your hand.",
+    "keywords": []
+  },
+  {
+    "name": "Sanar, Unfinished Genius // Wild Idea",
+    "mana_cost": "{U}{R} // {3}{U}{R}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Goblin Sorcerer // Sorcery",
+    "rarity": "uncommon",
+    "power": "0",
+    "toughness": "4",
+    "oracle_text": "Sanar enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // {T}: Create a Treasure token. Activate only if you've cast an instant or sorcery spell this turn. // Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle.",
+    "keywords": [
+      "Treasure",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Spectacular Skywhale",
+    "mana_cost": "{2}{U}{R}",
+    "cmc": 4.0,
+    "type_line": "Creature — Elemental Whale",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "4",
+    "oracle_text": "Flying // Opus — Whenever you cast an instant or sorcery spell, this creature gets +3/+0 until end of turn. If five or more mana was spent to cast that spell, put three +1/+1 counters on this creature instead.",
+    "keywords": [
+      "Flying",
+      "Opus"
+    ]
+  },
+  {
+    "name": "Splatter Technique",
+    "mana_cost": "{1}{U}{U}{R}{R}",
+    "cmc": 5.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Draw four cards. // • Splatter Technique deals 4 damage to each creature and planeswalker.",
+    "keywords": []
+  },
+  {
+    "name": "Stadium Tidalmage",
+    "mana_cost": "{2}{U}{R}",
+    "cmc": 4.0,
+    "type_line": "Creature — Djinn Sorcerer",
+    "rarity": "common",
+    "power": "4",
+    "toughness": "4",
+    "oracle_text": "Whenever this creature enters or attacks, you may draw a card. If you do, discard a card.",
+    "keywords": []
+  },
+  {
+    "name": "Stress Dream",
+    "mana_cost": "{3}{U}{R}",
+    "cmc": 5.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Stress Dream deals 5 damage to up to one target creature. Look at the top two cards of your library. Put one of those cards into your hand and the other on the bottom of your library.",
+    "keywords": []
+  },
+  {
+    "name": "Traumatic Critique",
+    "mana_cost": "{X}{U}{R}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Traumatic Critique deals X damage to any target. Draw two cards, then discard a card.",
+    "keywords": []
+  },
+  {
+    "name": "Vibrant Outburst",
+    "mana_cost": "{U}{R}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Vibrant Outburst deals 3 damage to any target. Tap up to one target creature.",
+    "keywords": []
+  },
+  {
+    "name": "Visionary's Dance",
+    "mana_cost": "{5}{U}{R}",
+    "cmc": 7.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create two 3/3 blue and red Elemental creature tokens with flying. // {2}, Discard this card: Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.",
+    "keywords": []
+  },
+  {
+    "name": "Zaffai and the Tempests",
+    "mana_cost": "{5}{U}{R}",
+    "cmc": 7.0,
+    "type_line": "Legendary Creature — Human Bard Sorcerer",
+    "rarity": "rare",
+    "power": "5",
+    "toughness": "7",
+    "oracle_text": "Once during each of your turns, you may cast an instant or sorcery spell from your hand without paying its mana cost.",
+    "keywords": []
+  },
+  {
+    "name": "Blech, Loafing Pest",
+    "mana_cost": "{1}{B}{G}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Pest",
+    "rarity": "rare",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Whenever you gain life, put a +1/+1 counter on each Pest, Bat, Insect, Snake, and Spider you control.",
+    "keywords": []
+  },
+  {
+    "name": "Bogwater Lumaret",
+    "mana_cost": "{B}{G}",
+    "cmc": 2.0,
+    "type_line": "Creature — Spirit Frog",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Whenever this creature or another creature you control enters, you gain 1 life.",
+    "keywords": []
+  },
+  {
+    "name": "Cauldron of Essence",
+    "mana_cost": "{1}{B}{G}",
+    "cmc": 3.0,
+    "type_line": "Artifact",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life. // {1}{B}{G}, {T}, Sacrifice a creature: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.",
+    "keywords": []
+  },
+  {
+    "name": "Dina's Guidance",
+    "mana_cost": "{1}{B}{G}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Search your library for a creature card, reveal it, put it into your hand or graveyard, then shuffle.",
+    "keywords": []
+  },
+  {
+    "name": "Essenceknit Scholar",
+    "mana_cost": "{B}{B/G}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Dryad Warlock",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "1",
+    "oracle_text": "When this creature enters, create a 1/1 black and green Pest creature token with \"Whenever this token attacks, you gain 1 life.\" // At the beginning of your end step, if a creature died under your control this turn, draw a card.",
+    "keywords": []
+  },
+  {
+    "name": "Grapple with Death",
+    "mana_cost": "{1}{B}{G}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Destroy target artifact or creature. You gain 1 life.",
+    "keywords": []
+  },
+  {
+    "name": "Lluwen, Exchange Student // Pest Friend",
+    "mana_cost": "{2}{B}{G} // {B/G}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Elf Druid // Sorcery",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Lluwen enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Exile a creature card from your graveyard: Lluwen becomes prepared. Activate only as a sorcery. // Create a 1/1 black and green Pest creature token with \"Whenever this token attacks, you gain 1 life.\"",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Mind Roots",
+    "mana_cost": "{1}{B}{G}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target player discards two cards. Put up to one land card discarded this way onto the battlefield tapped under your control.",
+    "keywords": []
+  },
+  {
+    "name": "Old-Growth Educator",
+    "mana_cost": "{2}{B}{G}",
+    "cmc": 4.0,
+    "type_line": "Creature — Treefolk Druid",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "4",
+    "oracle_text": "Vigilance, reach // Infusion — When this creature enters, put two +1/+1 counters on it if you gained life this turn.",
+    "keywords": [
+      "Infusion",
+      "Reach",
+      "Vigilance"
+    ]
+  },
+  {
+    "name": "Pest Mascot",
+    "mana_cost": "{1}{B}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Pest Ape",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Trample // Whenever you gain life, put a +1/+1 counter on this creature.",
+    "keywords": [
+      "Trample"
+    ]
+  },
+  {
+    "name": "Professor Dellian Fel",
+    "mana_cost": "{2}{B}{G}",
+    "cmc": 4.0,
+    "type_line": "Legendary Planeswalker — Dellian",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "+2: You gain 3 life. // 0: You draw a card and lose 1 life. // −3: Destroy target creature. // −6: You get an emblem with \"Whenever you gain life, target opponent loses that much life.\"",
+    "keywords": []
+  },
+  {
+    "name": "Root Manipulation",
+    "mana_cost": "{3}{B}{G}",
+    "cmc": 5.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Until end of turn, creatures you control get +2/+2 and gain menace and \"Whenever this creature attacks, you gain 1 life.\" (A creature with menace can't be blocked except by two or more creatures.)",
+    "keywords": []
+  },
+  {
+    "name": "Teacher's Pest",
+    "mana_cost": "{B}{G}",
+    "cmc": 2.0,
+    "type_line": "Creature — Skeleton Pest",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.) // Whenever this creature attacks, you gain 1 life. // {B}{G}: Return this card from your graveyard to the battlefield tapped.",
+    "keywords": [
+      "Menace"
+    ]
+  },
+  {
+    "name": "Vicious Rivalry",
+    "mana_cost": "{2}{B}{G}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "As an additional cost to cast this spell, pay X life. // Destroy all artifacts and creatures with mana value X or less.",
+    "keywords": []
+  },
+  {
+    "name": "Witherbloom Charm",
+    "mana_cost": "{B}{G}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • You may sacrifice a permanent. If you do, draw two cards. // • You gain 5 life. // • Destroy target nonland permanent with mana value 2 or less.",
+    "keywords": []
+  },
+  {
+    "name": "Witherbloom, the Balancer",
+    "mana_cost": "{6}{B}{G}",
+    "cmc": 8.0,
+    "type_line": "Legendary Creature — Elder Dragon",
+    "rarity": "mythic",
+    "power": "5",
+    "toughness": "5",
+    "oracle_text": "Affinity for creatures (This spell costs {1} less to cast for each creature you control.) // Flying, deathtouch // Instant and sorcery spells you cast have affinity for creatures.",
+    "keywords": [
+      "Deathtouch",
+      "Flying",
+      "Affinity"
+    ]
+  },
+  {
+    "name": "Ark of Hunger",
+    "mana_cost": "{2}{R}{W}",
+    "cmc": 4.0,
+    "type_line": "Artifact",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Whenever one or more cards leave your graveyard, this artifact deals 1 damage to each opponent and you gain 1 life. // {T}: Mill a card. You may play that card this turn.",
+    "keywords": [
+      "Mill"
+    ]
+  },
+  {
+    "name": "Aziza, Mage Tower Captain",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Djinn Sorcerer",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Whenever you cast an instant or sorcery spell, you may tap three untapped creatures you control. If you do, copy that spell. You may choose new targets for the copy.",
+    "keywords": []
+  },
+  {
+    "name": "Borrowed Knowledge",
+    "mana_cost": "{2}{R}{W}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Discard your hand, then draw cards equal to the number of cards in target opponent's hand. // • Discard your hand, then draw cards equal to the number of cards discarded this way.",
+    "keywords": []
+  },
+  {
+    "name": "Colossus of the Blood Age",
+    "mana_cost": "{4}{R}{W}",
+    "cmc": 6.0,
+    "type_line": "Artifact Creature — Construct",
+    "rarity": "uncommon",
+    "power": "6",
+    "toughness": "6",
+    "oracle_text": "When this creature enters, it deals 3 damage to each opponent and you gain 3 life. // When this creature dies, discard any number of cards, then draw that many cards plus one.",
+    "keywords": []
+  },
+  {
+    "name": "Hardened Academic",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Bird Cleric",
+    "rarity": "rare",
+    "power": "2",
+    "toughness": "1",
+    "oracle_text": "Flying, haste // Discard a card: This creature gains lifelink until end of turn. // Whenever one or more cards leave your graveyard, put a +1/+1 counter on target creature you control.",
+    "keywords": [
+      "Flying",
+      "Haste"
+    ]
+  },
+  {
+    "name": "Kirol, History Buff // Pack a Punch",
+    "mana_cost": "{R}{W} // {1}{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Vampire Cleric // Sorcery",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "Whenever one or more cards leave your graveyard, Kirol becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Mill a card. Put two +1/+1 counters on target creature. It gains trample until end of turn.",
+    "keywords": [
+      "Prepared",
+      "Mill"
+    ]
+  },
+  {
+    "name": "Lorehold Charm",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Each opponent sacrifices a nontoken artifact of their choice. // • Return target artifact or creature card with mana value 2 or less from your graveyard to the battlefield. // • Creatures you control get +1/+1 and gain trample until end of turn.",
+    "keywords": []
+  },
+  {
+    "name": "Lorehold, the Historian",
+    "mana_cost": "{3}{R}{W}",
+    "cmc": 5.0,
+    "type_line": "Legendary Creature — Elder Dragon",
+    "rarity": "mythic",
+    "power": "5",
+    "toughness": "5",
+    "oracle_text": "Flying, haste // Each instant and sorcery card in your hand has miracle {2}. (You may cast a card for its miracle cost when you draw it if it's the first card you drew this turn.) // At the beginning of each opponent's upkeep, you may discard a card. If you do, draw a card.",
+    "keywords": [
+      "Flying",
+      "Haste"
+    ]
+  },
+  {
+    "name": "Molten Note",
+    "mana_cost": "{X}{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Molten Note deals damage to target creature equal to the amount of mana spent to cast this spell. Untap all creatures you control. // Flashback {6}{R}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Practiced Scrollsmith",
+    "mana_cost": "{R}{R/W}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Dwarf Cleric",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "2",
+    "oracle_text": "First strike // When this creature enters, exile target noncreature, nonland card from your graveyard. Until the end of your next turn, you may cast that card.",
+    "keywords": [
+      "First strike"
+    ]
+  },
+  {
+    "name": "Pursue the Past",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "You gain 2 life. You may discard a card. If you do, draw two cards. // Flashback {2}{R}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+    "keywords": [
+      "Flashback"
+    ]
+  },
+  {
+    "name": "Spirit Mascot",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Spirit Ox",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Whenever one or more cards leave your graveyard, put a +1/+1 counter on this creature.",
+    "keywords": []
+  },
+  {
+    "name": "Startled Relic Sloth",
+    "mana_cost": "{2}{R}{W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Sloth Beast",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "4",
+    "oracle_text": "Trample, lifelink // At the beginning of combat on your turn, exile up to one target card from a graveyard.",
+    "keywords": [
+      "Lifelink",
+      "Trample"
+    ]
+  },
+  {
+    "name": "Suspend Aggression",
+    "mana_cost": "{1}{R}{W}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Exile target nonland permanent and the top card of your library. For each of those cards, its owner may play it until the end of their next turn.",
+    "keywords": []
+  },
+  {
+    "name": "Wilt in the Heat",
+    "mana_cost": "{2}{R}{W}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This spell costs {2} less to cast if one or more cards left your graveyard this turn. // Wilt in the Heat deals 5 damage to target creature. If that creature would die this turn, exile it instead.",
+    "keywords": []
+  },
+  {
+    "name": "Applied Geometry",
+    "mana_cost": "{2}{G}{U}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create a token that's a copy of target non-Aura permanent you control, except it's a 0/0 Fractal creature in addition to its other types. Put six +1/+1 counters on it.",
+    "keywords": []
+  },
+  {
+    "name": "Berta, Wise Extrapolator",
+    "mana_cost": "{2}{G}{U}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Frog Druid",
+    "rarity": "rare",
+    "power": "1",
+    "toughness": "4",
+    "oracle_text": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // Whenever one or more +1/+1 counters are put on Berta, add one mana of any color. // {X}, {T}: Create a 0/0 green and blue Fractal creature token and put X +1/+1 counters on it.",
+    "keywords": [
+      "Increment"
+    ]
+  },
+  {
+    "name": "Cuboid Colony",
+    "mana_cost": "{G}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Insect",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Flash // Flying, trample // Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)",
+    "keywords": [
+      "Flying",
+      "Trample",
+      "Flash",
+      "Increment"
+    ]
+  },
+  {
+    "name": "Embrace the Paradox",
+    "mana_cost": "{3}{G}{U}",
+    "cmc": 5.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Draw three cards. You may put a land card from your hand onto the battlefield tapped.",
+    "keywords": []
+  },
+  {
+    "name": "Fractal Mascot",
+    "mana_cost": "{4}{G}{U}",
+    "cmc": 6.0,
+    "type_line": "Creature — Fractal Elk",
+    "rarity": "common",
+    "power": "6",
+    "toughness": "6",
+    "oracle_text": "Trample // When this creature enters, tap target creature an opponent controls. Put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)",
+    "keywords": [
+      "Trample"
+    ]
+  },
+  {
+    "name": "Fractal Tender",
+    "mana_cost": "{3}{G}{U}",
+    "cmc": 5.0,
+    "type_line": "Creature — Elf Wizard",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Ward {2} // Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // At the beginning of each end step, if you put a counter on this creature this turn, create a 0/0 green and blue Fractal creature token and put three +1/+1 counters on it.",
+    "keywords": [
+      "Ward",
+      "Increment"
+    ]
+  },
+  {
+    "name": "Geometer's Arthropod",
+    "mana_cost": "{G}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Fractal Crab",
+    "rarity": "rare",
+    "power": "1",
+    "toughness": "4",
+    "oracle_text": "Whenever you cast a spell with {X} in its mana cost, look at the top X cards of your library. Put one of them into your hand and the rest on the bottom of your library in a random order.",
+    "keywords": []
+  },
+  {
+    "name": "Growth Curve",
+    "mana_cost": "{G}{U}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Put a +1/+1 counter on target creature you control, then double the number of +1/+1 counters on that creature.",
+    "keywords": []
+  },
+  {
+    "name": "Mind into Matter",
+    "mana_cost": "{X}{G}{U}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Draw X cards. Then you may put a permanent card with mana value X or less from your hand onto the battlefield tapped.",
+    "keywords": []
+  },
+  {
+    "name": "Paradox Surveyor",
+    "mana_cost": "{G}{G/U}{U}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elf Druid",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Reach // When this creature enters, look at the top five cards of your library. You may reveal a land card or a card with {X} in its mana cost from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+    "keywords": [
+      "Reach"
+    ]
+  },
+  {
+    "name": "Proctor's Gaze",
+    "mana_cost": "{2}{G}{U}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Return up to one target nonland permanent to its owner's hand. Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+    "keywords": []
+  },
+  {
+    "name": "Pterafractyl",
+    "mana_cost": "{X}{G}{U}",
+    "cmc": 2.0,
+    "type_line": "Creature — Dinosaur Fractal",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "0",
+    "oracle_text": "Flying // This creature enters with X +1/+1 counters on it. // When this creature enters, you gain 2 life.",
+    "keywords": [
+      "Flying"
+    ]
+  },
+  {
+    "name": "Quandrix Charm",
+    "mana_cost": "{G}{U}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Counter target spell unless its controller pays {2}. // • Destroy target enchantment. // • Target creature has base power and toughness 5/5 until end of turn.",
+    "keywords": []
+  },
+  {
+    "name": "Quandrix, the Proof",
+    "mana_cost": "{4}{G}{U}",
+    "cmc": 6.0,
+    "type_line": "Legendary Creature — Elder Dragon",
+    "rarity": "mythic",
+    "power": "6",
+    "toughness": "6",
+    "oracle_text": "Flying, trample // Cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.) // Instant and sorcery spells you cast from your hand have cascade.",
+    "keywords": [
+      "Cascade",
+      "Flying",
+      "Trample"
+    ]
+  },
+  {
+    "name": "Tam, Observant Sequencer // Deep Sight",
+    "mana_cost": "{2}{G}{U} // {G}{U}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Gorgon Wizard // Sorcery",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "3",
+    "oracle_text": "Landfall — Whenever a land you control enters, Tam becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // You draw a card and gain 1 life.",
+    "keywords": [
+      "Prepared",
+      "Landfall"
+    ]
+  }
+]

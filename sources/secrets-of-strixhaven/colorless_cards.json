@@ -1,0 +1,364 @@
+[
+  {
+    "name": "Biblioplex Tomekeeper",
+    "mana_cost": "{4}",
+    "cmc": 4.0,
+    "type_line": "Artifact Creature — Construct",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "When this creature enters, choose up to one — // • Target creature becomes prepared. (Only creatures with prepare spells can become prepared.) // • Target creature becomes unprepared.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Diary of Dreams",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact — Book",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Whenever you cast an instant or sorcery spell, put a page counter on this artifact. // {5}, {T}: Draw a card. This ability costs {1} less to activate for each page counter on this artifact.",
+    "keywords": []
+  },
+  {
+    "name": "Mage Tower Referee",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact Creature — Construct",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "1",
+    "oracle_text": "Whenever you cast a multicolored spell, put a +1/+1 counter on this creature.",
+    "keywords": []
+  },
+  {
+    "name": "Page, Loose Leaf",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Legendary Artifact Creature — Construct",
+    "rarity": "common",
+    "power": "0",
+    "toughness": "2",
+    "oracle_text": "{T}: Add {C}. // Grandeur — Discard another card named Page, Loose Leaf: Reveal cards from the top of your library until you reveal an instant or sorcery card. Put that card into your hand and the rest on the bottom of your library in a random order.",
+    "keywords": [
+      "Grandeur"
+    ]
+  },
+  {
+    "name": "Potioner's Trove",
+    "mana_cost": "{3}",
+    "cmc": 3.0,
+    "type_line": "Artifact",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "{T}: Add one mana of any color. // {T}: You gain 2 life. Activate only if you've cast an instant or sorcery spell this turn.",
+    "keywords": []
+  },
+  {
+    "name": "Rancorous Archaic",
+    "mana_cost": "{5}",
+    "cmc": 5.0,
+    "type_line": "Creature — Avatar",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "Trample, reach // Converge — This creature enters with a +1/+1 counter on it for each color of mana spent to cast it.",
+    "keywords": [
+      "Reach",
+      "Converge",
+      "Trample"
+    ]
+  },
+  {
+    "name": "Strixhaven Skycoach",
+    "mana_cost": "{3}",
+    "cmc": 3.0,
+    "type_line": "Artifact — Vehicle",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "2",
+    "oracle_text": "Flying // When this Vehicle enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle. // Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)",
+    "keywords": [
+      "Flying",
+      "Crew"
+    ]
+  },
+  {
+    "name": "Sundering Archaic",
+    "mana_cost": "{6}",
+    "cmc": 6.0,
+    "type_line": "Creature — Avatar",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Converge — When this creature enters, exile target nonland permanent an opponent controls with mana value less than or equal to the number of colors of mana spent to cast this creature. // {2}: Put target card from a graveyard on the bottom of its owner's library.",
+    "keywords": [
+      "Converge"
+    ]
+  },
+  {
+    "name": "The Dawning Archaic",
+    "mana_cost": "{10}",
+    "cmc": 10.0,
+    "type_line": "Legendary Creature — Avatar",
+    "rarity": "mythic",
+    "power": "7",
+    "toughness": "7",
+    "oracle_text": "This spell costs {1} less to cast for each instant and sorcery card in your graveyard. // Reach // Whenever The Dawning Archaic attacks, you may cast target instant or sorcery card from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",
+    "keywords": [
+      "Reach"
+    ]
+  },
+  {
+    "name": "Together as One",
+    "mana_cost": "{6}",
+    "cmc": 6.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Converge — Target player draws X cards, Together as One deals X damage to any target, and you gain X life, where X is the number of colors of mana spent to cast this spell.",
+    "keywords": [
+      "Converge"
+    ]
+  },
+  {
+    "name": "Transcendent Archaic",
+    "mana_cost": "{7}",
+    "cmc": 7.0,
+    "type_line": "Creature — Avatar",
+    "rarity": "uncommon",
+    "power": "6",
+    "toughness": "6",
+    "oracle_text": "Vigilance // Converge — When this creature enters, you may draw X cards, where X is the number of colors of mana spent to cast this spell. If you draw one or more cards this way, discard two cards.",
+    "keywords": [
+      "Vigilance",
+      "Converge"
+    ]
+  },
+  {
+    "name": "Plains",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Plains",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "({T}: Add {W}.)",
+    "keywords": []
+  },
+  {
+    "name": "Island",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Island",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "({T}: Add {U}.)",
+    "keywords": []
+  },
+  {
+    "name": "Swamp",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Swamp",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "({T}: Add {B}.)",
+    "keywords": []
+  },
+  {
+    "name": "Mountain",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Mountain",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "({T}: Add {R}.)",
+    "keywords": []
+  },
+  {
+    "name": "Forest",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Forest",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "({T}: Add {G}.)",
+    "keywords": []
+  },
+  {
+    "name": "Forum of Amity",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped. // {T}: Add {W} or {B}. // {2}{W}{B}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Shattered Sanctum",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped unless you control two or more other lands. // {T}: Add {W} or {B}.",
+    "keywords": []
+  },
+  {
+    "name": "Spectacle Summit",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped. // {T}: Add {U} or {R}. // {2}{U}{R}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Stormcarved Coast",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped unless you control two or more other lands. // {T}: Add {U} or {R}.",
+    "keywords": []
+  },
+  {
+    "name": "Deathcap Glade",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped unless you control two or more other lands. // {T}: Add {B} or {G}.",
+    "keywords": []
+  },
+  {
+    "name": "Titan's Grave",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped. // {T}: Add {B} or {G}. // {2}{B}{G}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Fields of Strife",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped. // {T}: Add {R} or {W}. // {2}{R}{W}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Sundown Pass",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped unless you control two or more other lands. // {T}: Add {R} or {W}.",
+    "keywords": []
+  },
+  {
+    "name": "Dreamroot Cascade",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped unless you control two or more other lands. // {T}: Add {G} or {U}.",
+    "keywords": []
+  },
+  {
+    "name": "Paradox Gardens",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "This land enters tapped. // {T}: Add {G} or {U}. // {2}{G}{U}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Great Hall of the Biblioplex",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "{T}: Add {C}. // {T}, Pay 1 life: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell. // {5}: If this land isn't a creature, it becomes a 2/4 Wizard creature with \"Whenever you cast an instant or sorcery spell, this creature gets +1/+0 until end of turn.\" It's still a land.",
+    "keywords": []
+  },
+  {
+    "name": "Petrified Hamlet",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "When this land enters, choose a land card name. // Activated abilities of sources with the chosen name can't be activated unless they're mana abilities. // Lands with the chosen name have \"{T}: Add {C}.\" // {T}: Add {C}.",
+    "keywords": []
+  },
+  {
+    "name": "Skycoach Waypoint",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "{T}: Add {C}. // {3}, {T}: Target creature becomes prepared. (Only creatures with prepare spells can become prepared.)",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Terramorphic Expanse",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+    "keywords": []
+  }
+]

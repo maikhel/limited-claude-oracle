@@ -1,0 +1,404 @@
+[
+  {
+    "name": "Aberrant Manawurm",
+    "mana_cost": "{3}{G}",
+    "cmc": 4.0,
+    "type_line": "Creature — Wurm",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "5",
+    "oracle_text": "Trample // Whenever you cast an instant or sorcery spell, this creature gets +X/+0 until end of turn, where X is the amount of mana spent to cast that spell.",
+    "keywords": [
+      "Trample"
+    ]
+  },
+  {
+    "name": "Additive Evolution",
+    "mana_cost": "{3}{G}{G}",
+    "cmc": 5.0,
+    "type_line": "Enchantment",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "When this enchantment enters, create a 0/0 green and blue Fractal creature token. Put three +1/+1 counters on it. // At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. It gains vigilance until end of turn.",
+    "keywords": []
+  },
+  {
+    "name": "Ambitious Augmenter",
+    "mana_cost": "{G}",
+    "cmc": 1.0,
+    "type_line": "Creature — Turtle Wizard",
+    "rarity": "rare",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // When this creature dies, if it had one or more counters on it, create a 0/0 green and blue Fractal creature token, then put this creature's counters on that token.",
+    "keywords": [
+      "Increment"
+    ]
+  },
+  {
+    "name": "Burrog Barrage",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature you control gets +1/+0 until end of turn if you've cast another instant or sorcery spell this turn. Then it deals damage equal to its power to up to one target creature an opponent controls.",
+    "keywords": []
+  },
+  {
+    "name": "Chelonian Tackle",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature you control gets +0/+10 until end of turn. Then it fights up to one target creature an opponent controls. (Each deals damage equal to its power to the other.)",
+    "keywords": [
+      "Fight"
+    ]
+  },
+  {
+    "name": "Comforting Counsel",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Enchantment",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Whenever you gain life, put a growth counter on this enchantment. // As long as there are five or more growth counters on this enchantment, creatures you control get +3/+3.",
+    "keywords": []
+  },
+  {
+    "name": "Efflorescence",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Put two +1/+1 counters on target creature. // Infusion — If you gained life this turn, that creature also gains trample and indestructible until end of turn.",
+    "keywords": [
+      "Infusion"
+    ]
+  },
+  {
+    "name": "Emeritus of Abundance // Regrowth",
+    "mana_cost": "{2}{G} // {1}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elf Druid // Sorcery",
+    "rarity": "mythic",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Vigilance // This creature enters prepared. // Whenever this creature attacks, if you control eight or more lands, this creature becomes prepared. // Return target card from your graveyard to your hand.",
+    "keywords": [
+      "Vigilance",
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Emil, Vastlands Roamer",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Elf Druid",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Creatures you control with +1/+1 counters on them have trample. // {4}{G}, {T}: Create a 0/0 green and blue Fractal creature token. Put X +1/+1 counters on it, where X is the number of differently named lands you control.",
+    "keywords": []
+  },
+  {
+    "name": "Environmental Scientist",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Druid",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "When this creature enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.",
+    "keywords": []
+  },
+  {
+    "name": "Follow the Lumarets",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Infusion — Look at the top four cards of your library. You may reveal a creature or land card from among them and put it into your hand. If you gained life this turn, you may instead reveal two creature and/or land cards from among them and put them into your hand. Put the rest on the bottom of your library in a random order.",
+    "keywords": [
+      "Infusion"
+    ]
+  },
+  {
+    "name": "Germination Practicum",
+    "mana_cost": "{3}{G}{G}",
+    "cmc": 5.0,
+    "type_line": "Sorcery — Lesson",
+    "rarity": "mythic",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Put two +1/+1 counters on each creature you control. // Paradigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",
+    "keywords": [
+      "Paradigm"
+    ]
+  },
+  {
+    "name": "Glorious Decay",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Choose one — // • Destroy target artifact. // • Glorious Decay deals 4 damage to target creature with flying. // • Exile target card from a graveyard. Draw a card.",
+    "keywords": []
+  },
+  {
+    "name": "Hungry Graffalon",
+    "mana_cost": "{3}{G}",
+    "cmc": 4.0,
+    "type_line": "Creature — Giraffe",
+    "rarity": "common",
+    "power": "3",
+    "toughness": "4",
+    "oracle_text": "Reach // Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)",
+    "keywords": [
+      "Reach",
+      "Increment"
+    ]
+  },
+  {
+    "name": "Infirmary Healer // Stream of Life",
+    "mana_cost": "{1}{G} // {X}{G}",
+    "cmc": 2.0,
+    "type_line": "Creature — Cat Cleric // Sorcery",
+    "rarity": "uncommon",
+    "power": "2",
+    "toughness": "3",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Target player gains X life.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Lumaret's Favor",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Infusion — When you cast this spell, copy it if you gained life this turn. You may choose new targets for the copy. // Target creature gets +2/+4 until end of turn.",
+    "keywords": [
+      "Infusion"
+    ]
+  },
+  {
+    "name": "Mindful Biomancer",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Creature — Dryad Druid",
+    "rarity": "common",
+    "power": "2",
+    "toughness": "2",
+    "oracle_text": "When this creature enters, you gain 1 life. // {2}{G}: This creature gets +2/+2 until end of turn. Activate only once each turn.",
+    "keywords": []
+  },
+  {
+    "name": "Noxious Newt",
+    "mana_cost": "{1}{G}",
+    "cmc": 2.0,
+    "type_line": "Creature — Salamander",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "2",
+    "oracle_text": "Deathtouch // {T}: Add {G}.",
+    "keywords": [
+      "Deathtouch"
+    ]
+  },
+  {
+    "name": "Oracle's Restoration",
+    "mana_cost": "{G}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Target creature you control gets +1/+1 until end of turn. You draw a card and gain 1 life.",
+    "keywords": []
+  },
+  {
+    "name": "Pestbrood Sloth",
+    "mana_cost": "{3}{G}",
+    "cmc": 4.0,
+    "type_line": "Creature — Plant Sloth",
+    "rarity": "uncommon",
+    "power": "4",
+    "toughness": "4",
+    "oracle_text": "Reach // When this creature dies, create two 1/1 black and green Pest creature tokens with \"Whenever this token attacks, you gain 1 life.\"",
+    "keywords": [
+      "Reach"
+    ]
+  },
+  {
+    "name": "Planar Engineering",
+    "mana_cost": "{3}{G}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "rare",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Sacrifice two lands. Search your library for four basic land cards, put them onto the battlefield tapped, then shuffle.",
+    "keywords": []
+  },
+  {
+    "name": "Shopkeeper's Bane",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Badger Pest",
+    "rarity": "common",
+    "power": "4",
+    "toughness": "2",
+    "oracle_text": "Trample // Whenever this creature attacks, you gain 2 life.",
+    "keywords": [
+      "Trample"
+    ]
+  },
+  {
+    "name": "Slumbering Trudge",
+    "mana_cost": "{X}{G}",
+    "cmc": 1.0,
+    "type_line": "Creature — Plant Beast",
+    "rarity": "rare",
+    "power": "6",
+    "toughness": "6",
+    "oracle_text": "This creature enters with a number of stun counters on it equal to three minus X. If X is 2 or less, it enters tapped.",
+    "keywords": []
+  },
+  {
+    "name": "Snarl Song",
+    "mana_cost": "{5}{G}",
+    "cmc": 6.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Converge — Create two 0/0 green and blue Fractal creature tokens. Put X +1/+1 counters on each of them and you gain X life, where X is the number of colors of mana spent to cast this spell.",
+    "keywords": [
+      "Converge"
+    ]
+  },
+  {
+    "name": "Studious First-Year // Rampant Growth",
+    "mana_cost": "{G} // {1}{G}",
+    "cmc": 1.0,
+    "type_line": "Creature — Bear Wizard // Sorcery",
+    "rarity": "common",
+    "power": "1",
+    "toughness": "1",
+    "oracle_text": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+    "keywords": [
+      "Prepared"
+    ]
+  },
+  {
+    "name": "Tenured Concocter",
+    "mana_cost": "{4}{G}",
+    "cmc": 5.0,
+    "type_line": "Creature — Troll Druid",
+    "rarity": "common",
+    "power": "4",
+    "toughness": "5",
+    "oracle_text": "Vigilance // Whenever this creature becomes the target of a spell or ability an opponent controls, you may draw a card. // Infusion — This creature gets +2/+0 as long as you gained life this turn.",
+    "keywords": [
+      "Infusion",
+      "Vigilance"
+    ]
+  },
+  {
+    "name": "Thornfist Striker",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elf Druid",
+    "rarity": "uncommon",
+    "power": "3",
+    "toughness": "3",
+    "oracle_text": "Ward {1} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.) // Infusion — Creatures you control get +1/+0 and have trample as long as you gained life this turn.",
+    "keywords": [
+      "Infusion",
+      "Ward"
+    ]
+  },
+  {
+    "name": "Topiary Lecturer",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Elf Druid",
+    "rarity": "uncommon",
+    "power": "1",
+    "toughness": "2",
+    "oracle_text": "Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) // {T}: Add an amount of {G} equal to this creature's power.",
+    "keywords": [
+      "Increment"
+    ]
+  },
+  {
+    "name": "Vastlands Scavenger // Bind to Life",
+    "mana_cost": "{1}{G}{G} // {4}{G}",
+    "cmc": 3.0,
+    "type_line": "Creature — Bear Druid // Instant",
+    "rarity": "rare",
+    "power": "4",
+    "toughness": "4",
+    "oracle_text": "Deathtouch // This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Mill seven cards. Then put a creature card from among them onto the battlefield.",
+    "keywords": [
+      "Prepared",
+      "Mill",
+      "Deathtouch"
+    ]
+  },
+  {
+    "name": "Wildgrowth Archaic",
+    "mana_cost": "{2/G}{2/G}",
+    "cmc": 4.0,
+    "type_line": "Creature — Avatar",
+    "rarity": "rare",
+    "power": "0",
+    "toughness": "0",
+    "oracle_text": "Trample, reach // Converge — This creature enters with a +1/+1 counter on it for each color of mana spent to cast it. // Whenever you cast a creature spell, that creature enters with X additional +1/+1 counters on it, where X is the number of colors of mana spent to cast it.",
+    "keywords": [
+      "Reach",
+      "Converge",
+      "Trample"
+    ]
+  },
+  {
+    "name": "Wild Hypothesis",
+    "mana_cost": "{X}{G}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "rarity": "common",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Create a 0/0 green and blue Fractal creature token. Put X +1/+1 counters on it. // Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",
+    "keywords": [
+      "Surveil"
+    ]
+  },
+  {
+    "name": "Zimone's Experiment",
+    "mana_cost": "{3}{G}",
+    "cmc": 4.0,
+    "type_line": "Sorcery",
+    "rarity": "uncommon",
+    "power": null,
+    "toughness": null,
+    "oracle_text": "Look at the top five cards of your library. You may reveal up to two creature and/or land cards from among them, then put the rest on the bottom of your library in a random order. Put all land cards revealed this way onto the battlefield tapped and put all creature cards revealed this way into your hand.",
+    "keywords": []
+  }
+]
