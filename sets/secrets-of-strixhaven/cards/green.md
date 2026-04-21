@@ -51,50 +51,50 @@ Creature — Wurm. 2/5.
 Trample. Whenever you cast an instant or sorcery, it gets +X/+0 until end of turn where X is the mana spent on that spell.
 Big trampling creature that hits harder than most in SOS. Quandrix with expensive spells and X-spells will love this. Less appealing if your spells are cheap, but great in the right shell.
 
-**Additive Evolution** ({3}{G}{G}) — Rating: 7/10
+**Additive Evolution** ({3}{G}{G}) — Rating: 8/10
 Enchantment.
 When it enters, create a 0/0 Fractal token with three +1/+1 counters. At the start of combat on your turn, put a +1/+1 counter on a creature you control and it gains vigilance until end of turn.
-Creates a 3/3 on entry which is enough for a 5-drop. Then free +1/+1 counter + vigilance every turn makes all combats favorable. Amazing in Quandrix to enable counter-trigger cards.
+Creates a 3/3 on entry which is enough for a 5-drop. Then free +1/+1 counter + vigilance every turn makes all combats favorable. Amazing in Quandrix. Limited Level-Ups Grade B — hard for most decks to remove.
 
 **Chelonian Tackle** ({2}{G}) — Rating: 5/10
 Sorcery.
 Target creature you control gets +0/+10 until end of turn, then fights up to one target creature an opponent controls.
 +0/+10 is weird but guarantees your creature survives the fight (deathtouch excepted). Very serviceable fight spell that removes the inherent downside of trading your creature. Need enough power to kill the target though.
 
-**Emil, Vastlands Roamer** ({2}{G}) — Rating: 4/10
+**Emil, Vastlands Roamer** ({2}{G}) — Rating: 5/10
 Legendary Creature — Elf Druid. 3/3.
 Creatures you control with +1/+1 counters have trample. {4}{G}, {T}: Create a Fractal token with X +1/+1 counters, where X is the number of differently named lands you control.
-In average 2-color deck, makes 2/2 or 3/3 Fractals with dual lands — not good enough for the cost. Excels in 5-color where you make 6/6 or 7/7 with trample. Fine as a 3-mana 3/3 body regardless.
+In average 2-color deck, makes 2/2 or 3/3 Fractals with dual lands — not good enough for the cost. Excels in 5-color where you make 6/6 or 7/7 with trample. Fine as a 3-mana 3/3 body regardless. Limited Level-Ups: solid in multicolor decks.
 
-**Environmental Scientist** ({1}{G}) — Rating: 7/10
+**Environmental Scientist** ({1}{G}) — Rating: 8/10
 Creature — Human Druid. 2/2.
 When it enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.
-We usually pay 3 mana for this effect (Civic Wayfinder, District Guide). Getting it on a 2-drop without losing stats is unprecedented. These cards are always fantastic in multicolor sets. Likely one of green's best non-rare cards.
+We usually pay 3 mana for this effect (Civic Wayfinder, District Guide). Getting it on a 2-drop without losing stats is unprecedented. Limited Level-Ups top green uncommon — Grade A-. "Pushed" value: body + fixing.
 
-**Infirmary Healer // Stream of Life** ({1}{G} // {X}{G}) — Rating: 3/10
+**Infirmary Healer // Stream of Life** ({1}{G} // {X}{G}) — Rating: 5/10
 Creature — Cat Cleric // Sorcery. 2/3.
 Enters prepared. // Target player gains X life.
-Stream of Life is terrible, but as a free bonus on a 2-mana 2/3 it's fine. Perfectly acceptable curve filler, nothing exciting.
+Stream of Life is terrible, but as a free bonus on a 2-mana 2/3 it's fine. Limited Level-Ups Grade C++: reliable stats with a late-game mana sink.
 
 **Lumaret's Favor** ({1}{G}) — Rating: 3/10
 Instant.
 Infusion — When you cast this spell, copy it if you gained life this turn. Target creature gets +2/+4 until end of turn.
 +2/+4 is a decent combat trick. Copying with infusion guarantees the combat win or protects two creatures, but those scenarios are niche. Just a combat trick at the end of the day.
 
-**Pestbrood Sloth** ({3}{G}) — Rating: 6/10
+**Pestbrood Sloth** ({3}{G}) — Rating: 7/10
 Creature — Plant Sloth. 4/4.
 Reach. When it dies, create two 1/1 black and green Pest tokens that gain you 1 life when they attack.
-Eerily similar to Seed Guardian (mythic uncommon from OGW). Big reach body that replaces itself with two tokens is incredible. 4/4 reach is nasty on defense, and the death trigger gives you board presence even when removed.
+Eerily similar to Seed Guardian (mythic uncommon from OGW). Big reach body that replaces itself with two tokens is incredible. 4/4 reach is nasty on defense, and the death trigger gives you board presence even when removed. Limited Level-Ups Grade C++ — well-statted with high-impact death trigger.
 
 **Snarl Song** ({5}{G}) — Rating: 7/10
 Sorcery.
 Converge — Create two 0/0 Fractal tokens. Put X +1/+1 counters on each and gain X life, where X is the number of colors spent to cast it.
-Ridiculous in 5-color: 6 mana for two 5/5s and 5 life. In 2-color, two 2/2s + 2 life is weak and probably unplayable. So powerful in 5-color that it's a reason to force the archetype.
+Ridiculous in 5-color: 6 mana for two 5/5s and 5 life. In 2-color, two 2/2s + 2 life is weak and probably unplayable. Limited Level-Ups calls it possibly the best Converge payoff — Grade B/B-, "absurd" at 4+ colors.
 
-**Thornfist Striker** ({2}{G}) — Rating: 6/10
+**Thornfist Striker** ({2}{G}) — Rating: 7/10
 Creature — Elf Druid. 3/3.
 Ward {1}. Infusion — Creatures you control get +1/+0 and have trample as long as you gained life this turn.
-If infusion is always active, this is very powerful — 4/3 with trample that gives all your creatures +1/+0 and trample. Pest tokens enable infusion during combat, just in time for the bonus. Ward protects from cheap removal.
+If infusion is always active, this is very powerful — 4/3 with trample that gives all your creatures +1/+0 and trample. Pest tokens enable infusion during combat, just in time for the bonus. Ward protects from cheap removal. Limited Level-Ups Grade B-, "glue" for Witherbloom.
 
 **Topiary Lecturer** ({2}{G}) — Rating: 7/10
 Creature — Elf Druid. 1/2.
@@ -118,7 +118,7 @@ Target creature you control gets +1/+0 if you've cast another instant or sorcery
 **Efflorescence** ({2}{G}) — Rating: 2/10
 Instant.
 Put two +1/+1 counters on target creature. Infusion — if you gained life this turn, that creature also gains trample and indestructible until end of turn.
-3 mana for two +1/+1 counters is defensible as a combat trick, with or without infusion. But costs way more than expected for a trick without enough compensation. Playable if you lack removal but not exciting. (Video highlighted as top green trick — Draftsim more skeptical.)
+3 mana for two +1/+1 counters is defensible as a combat trick, with or without infusion. Limited Level-Ups Grade D — generally too narrow.
 
 **Follow the Lumarets** ({1}{G}) — Rating: 4/10
 Sorcery.
@@ -140,15 +140,15 @@ Creature — Dryad Druid. 2/2.
 When it enters, gain 1 life. {2}{G}: Gets +2/+2 until end of turn (once per turn).
 Tried and tested design: 2-drop 2/2 that pumps to 4/4. Discourages blocking even without activation. Turns on infusion with ETB lifegain, making it a valuable 2-drop.
 
-**Noxious Newt** ({1}{G}) — Rating: 5/10
+**Noxious Newt** ({1}{G}) — Rating: 6/10
 Creature — Salamander. 1/2.
 Deathtouch. {T}: Add {G}.
-2-mana deathtouch creature that also taps for mana — dual-purpose. Blocks profitably, ramps you, and the deathtouch is always relevant. Better than it looks. (Video: top green common.)
+2-mana deathtouch creature that also taps for mana — dual-purpose. Blocks profitably, ramps you, and the deathtouch is always relevant. Limited Level-Ups premiere 2-drop for blue-green — Grade C++, top green common.
 
-**Oracle's Restoration** ({G}) — Rating: 4/10
+**Oracle's Restoration** ({G}) — Rating: 3/10
 Sorcery.
 Target creature you control gets +1/+1 until end of turn. Draw a card and gain 1 life.
-For 1 mana: enables infusion, draws a card, triggers repartee (despite not being in Silverquill colors), and pumps. Happy to play multiples in Witherbloom; rarely bad to cast.
+For 1 mana: enables infusion, draws a card, triggers repartee (despite not being in Silverquill colors), and pumps. Limited Level-Ups considers it too low-impact — requires a creature target to use.
 
 **Shopkeeper's Bane** ({2}{G}) — Rating: 2/10
 Creature — Badger Pest. 4/2.
@@ -158,7 +158,7 @@ A 3-mana 4/2 often trades for far worse creatures, which is discouraging. The 2 
 **Studious First-Year // Rampant Growth** ({G} // {1}{G}) — Rating: 6/10
 Creature — Bear Wizard // Sorcery. 1/1.
 Enters prepared. // Search your library for a basic land, put it onto the battlefield tapped, then shuffle.
-Cast turn 1, Rampant Growth turn 2 is an excellent opening play. Later, casting both together is essentially Farhaven Elf. Ramp on turn 2 is always premium, and this enables it. Likely green's best common.
+Cast turn 1, Rampant Growth turn 2 is an excellent opening play. Later, casting both together is essentially Farhaven Elf. Likely green's best common. Limited Level-Ups Grade C — excellent early-game ramp and fixing.
 
 **Tenured Concocter** ({4}{G}) — Rating: 1/10
 Creature — Troll Druid. 4/5.

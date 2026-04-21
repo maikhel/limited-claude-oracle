@@ -46,9 +46,9 @@ Trample. Ward — discard a card. Infusion — at the beginning of your end step
 
 ## Uncommon
 
-**Arcane Omens** ({4}{B}) — Rating: 1/10
+**Arcane Omens** ({4}{B}) — Rating: 3/10
 Sorcery.
-Converge — target player discards X cards, where X is the number of colors of mana spent to cast this spell. TRAP: 5 mana to force discards doesn't affect the board. Against many decks opponents' hands are empty by then. Powerful sideboard card at best if format is very slow. (Sources: Draftsim 1/10, Video: trap)
+Converge — target player discards X cards, where X is the number of colors of mana spent to cast this spell. Mostly a trap at 5 mana if you can't converge big. Limited Level-Ups notes that with 4–5 colors it can gut an opponent's hand mid-to-late game (Grade C in 5-color shells). Still a sideboard card in most decks. (Sources: Draftsim 1/10.)
 
 **Arnyn, Deathbloom Botanist** ({2}{B}) — Rating: 5/10
 Legendary Creature — Vampire Druid. 2/2.
@@ -66,9 +66,9 @@ Target opponent exiles a creature or planeswalker they control with the highest 
 Creature — Zombie Warlock. 4/2.
 {1}{B}, exile this card from your graveyard: create two 1/1 white and black Inkling creature tokens with flying. 4-mana 4/2 body is mediocre, but the real power is the graveyard ability. If you can discard it rather than cast it, you get two Inkling fliers for 2 mana — like flashing back Lingering Souls.
 
-**Foolish Fate** ({2}{B}) — Rating: 6/10
+**Foolish Fate** ({2}{B}) — Rating: 7/10
 Instant.
-Destroy target creature. Infusion — if you gained life this turn, that creature's controller loses 3 life. Clean unconditional removal at a good rate. Easy infusion bonus deals significant extra damage. Best in Witherbloom but any black deck wants this. Possible splash card.
+Destroy target creature. Infusion — if you gained life this turn, that creature's controller loses 3 life. Clean unconditional removal at a good rate. Easy infusion bonus deals significant extra damage. Best in Witherbloom but any black deck wants this. Possible splash card. Limited Level-Ups high-priority uncommon — Grade B, massive in green-black.
 
 **Forum Necroscribe** ({5}{B}) — Rating: 7/10
 Creature — Troll Warlock. 5/4.
@@ -86,9 +86,9 @@ Whenever you gain life for the first time each turn, this creature becomes prepa
 Creature — Orc Warlock. 2/2.
 Infusion — when this creature enters, target creature an opponent controls gets -4/-4 until end of turn if you gained life this turn. If you can enable infusion reliably, this is a broken uncommon: 3-mana 2/2 that kills a creature on ETB. Very powerful Witherbloom payoff. Starting high on this one.
 
-**Rabid Attack** ({1}{B}) — Rating: 1/10
+**Rabid Attack** ({1}{B}) — Rating: 4/10
 Instant.
-Until end of turn, any number of target creatures you control each get +1/+0 and gain "When this creature dies, draw a card." BCSM trap — requires too many things to go right. Technically a targeted spell for repartee and good sideboard vs board wipes, but usually does nothing.
+Until end of turn, any number of target creatures you control each get +1/+0 and gain "When this creature dies, draw a card." Limited Level-Ups rates this higher as an archetype-specific payoff — the combination of team buff + draw-on-death is powerful with disposable Pest tokens. Still situational, but not the trap earlier sources suggested.
 
 **Scathing Shadelock // Venomous Words** ({4}{B} // {B}) — Rating: 1/10
 Creature — Snake Warlock // Sorcery. 4/6.
@@ -100,41 +100,41 @@ At the beginning of your first main phase, becomes prepared. Prepared spell: tar
 Creature — Human Warlock // Sorcery. 3/2.
 Enters prepared. Prepared spell: put a +1/+1 counter on target creature and you gain 1 life. Mostly vanilla but the cheap prepared spell triggers both infusion and repartee, bridging Witherbloom and Silverquill. Decent common.
 
-**Burrog Banemaker** ({B}) — Rating: 4/10
+**Burrog Banemaker** ({B}) — Rating: 5/10
 Creature — Frog Warlock. 1/1.
-Deathtouch. {1}{B}: this creature gets +1/+1 until end of turn. 1-mana deathtoucher is always serviceable. Pump ability makes it survive combat and annoying to play against.
+Deathtouch. {1}{B}: this creature gets +1/+1 until end of turn. 1-mana deathtoucher is always serviceable. Pump ability makes it survive combat and annoying to play against. Limited Level-Ups notes it's a consistent threat of activation.
 
 **Cheerful Osteomancer // Raise Dead** ({3}{B} // {B}) — Rating: 5/10
 Creature — Orc Warlock // Sorcery. 4/2.
 Enters prepared. Prepared spell: return target creature card from your graveyard to your hand. Common Gravedigger — extra mana for the ability but 2 extra power compensates. Two copies loop each other from the graveyard, which is a strong common-only combo to draft toward.
 
-**Cost of Brilliance** ({2}{B}) — Rating: 3/10
+**Cost of Brilliance** ({2}{B}) — Rating: 6/10
 Sorcery.
-Target player draws two cards and loses 2 life. Put a +1/+1 counter on up to one target creature. 3-mana draw-two has fallen out of favor, but the +1/+1 counter triggers repartee, which adds real value. Playable in some decks.
+Target player draws two cards and loses 2 life. Put a +1/+1 counter on up to one target creature. 3-mana draw-two plus a +1/+1 counter that triggers repartee — Limited Level-Ups grades C+/B- and calls it "glue" for both Silverquill and Witherbloom.
 
 **Last Gasp** ({1}{B}) — Rating: 6/10
 Instant.
-Target creature gets -3/-3 until end of turn. -3/-3 for 2 mana at instant speed is perfect for removing small creatures and ambushing bigger ones in combat. Probably black's best common. (Sources: Draftsim 6/10, Video: top black common.)
+Target creature gets -3/-3 until end of turn. -3/-3 for 2 mana at instant speed is perfect for removing small creatures and ambushing bigger ones in combat. Probably black's best common. (Sources: Draftsim 6/10, Limited Level-Ups Grade C+, top black common.)
 
 **Masterful Flourish** ({B}) — Rating: 1/10
 Instant.
 Target creature you control gets +1/+0 and gains indestructible until end of turn. Combat tricks like this are often awkward and not guaranteed to work as planned. Triggers repartee but you shouldn't be desperate enough to play this. (Sources: Draftsim 1/10, Video: noted as black's combat trick but beware.)
 
-**Melancholic Poet** ({1}{B}) — Rating: 3/10
+**Melancholic Poet** ({1}{B}) — Rating: 4/10
 Creature — Elf Bard. 2/2.
-Repartee — whenever you cast an instant or sorcery that targets a creature, each opponent loses 1 life and you gain 1 life. 2-mana 2/2 curve filler with a minor but welcome drain effect on repartee. Fine but not exciting.
+Repartee — whenever you cast an instant or sorcery that targets a creature, each opponent loses 1 life and you gain 1 life. 2-mana 2/2 curve filler with a minor but welcome drain effect on repartee. Limited Level-Ups highlights it curves perfectly into Cost of Brilliance and similar permanent-targeters.
 
 **Pull from the Grave** ({2}{B}) — Rating: 3/10
 Sorcery.
 Return up to two target creature cards from your graveyard to your hand. You gain 2 life. Soul Salvage variant with lifegain upside. Getting back two good ETB creatures is great value. Combos with Practiced Scrollsmith for an infinite loop. (Note: combo piece with Zealous Lorecaster per video.)
 
-**Send in the Pest** ({1}{B}) — Rating: 4/10
+**Send in the Pest** ({1}{B}) — Rating: 6/10
 Sorcery.
-Each opponent discards a card. You create a 1/1 black and green Pest token with "Whenever this token attacks, you gain 1 life." Ravenous Rats variant — solid early play that disrupts opponent and creates a Pest for infusion enablement.
+Each opponent discards a card. You create a 1/1 black and green Pest token with "Whenever this token attacks, you gain 1 life." Ravenous Rats variant — solid early play that disrupts opponent and creates a Pest for infusion enablement. Limited Level-Ups top black common — Grade B-.
 
 **Sneering Shadewriter** ({4}{B}) — Rating: 3/10
 Creature — Vampire Warlock. 3/3.
-Flying. When this creature enters, each opponent loses 2 life and you gain 2 life. Common 5-drops are a dime a dozen. The drain 2 can close games and it's good to flicker, but you can usually find something better. (Sources: Draftsim 3/10, Video: highlighted as top common — likely overrated there.)
+Flying. When this creature enters, each opponent loses 2 life and you gain 2 life. Common 5-drops are a dime a dozen. The drain 2 can close games and it's good to flicker, but you can usually find something better. (Sources: Draftsim 3/10, older video highlighted as top common — likely overrated there.)
 
 **Ulna Alley Shopkeep** ({2}{B}) — Rating: 1/10
 Creature — Goblin Warlock. 2/3.

@@ -52,9 +52,9 @@ Exiles target creature you control, then returns it to the battlefield with a +1
 Sorcery. Flashback — tap three untapped creatures you control.
 Creates a 2/2 red and white Spirit token. Token generation on later turns; requires 3 creatures.
 
-**Primary Research** ({4}{W}) — Rating: 5/10
+**Primary Research** ({4}{W}) — Rating: 7/10
 Enchantment.
-On ETB, returns target nonland permanent with mana value 3 or less from your graveyard to the battlefield. At your end step, if a card left your graveyard this turn, draw a card. Reanimation with card draw; perfect for Lorehold.
+On ETB, returns target nonland permanent with mana value 3 or less from your graveyard to the battlefield. At your end step, if a card left your graveyard this turn, draw a card. Reanimation with card draw; perfect for Lorehold. Limited Level-Ups calls it an excellent value engine (Grade B/B+).
 
 **Stand Up for Yourself** ({2}{W}) — Rating: 5/10
 Instant.
@@ -62,23 +62,23 @@ Destroys target creature with power 3 or greater. Conditional removal; cheap cos
 
 **Graduation Day** ({W}) — Rating: 4/10
 Enchantment.
-Repartee — Whenever you cast an instant or sorcery that targets a creature, put a +1/+1 counter on target creature you control. Cheap repartee trigger but lacks consistency.
+Repartee — Whenever you cast an instant or sorcery that targets a creature, put a +1/+1 counter on target creature you control. Cheap repartee trigger but lacks consistency. Limited Level-Ups hosts split: could be a powerhouse in the right deck (dedicated Repartee shell) or a low-impact "cowardly" draw otherwise.
 
 **Inkshape Demonstrator** ({3}{W}) — Rating: 4/10
 Creature — Elephant Cleric. 3/4. Ward {2}.
 Repartee — Whenever you cast an instant or sorcery that targets a creature, this creature gets +1/+0 and gains lifelink until end of turn. Conditional lifelink; 4/4 when repartee triggers.
 
-**Quill-Blade Laureate // Twofold Intent** ({1}{W} // {1}{W}) — Rating: 4/10
+**Quill-Blade Laureate // Twofold Intent** ({1}{W} // {1}{W}) — Rating: 6/10
 Creature — Human Cleric // Sorcery. 1/1. Double strike.
-Enters prepared to cast Twofold Intent (target creature gets +1/+0 and gains double strike until end of turn). Double strike body; perfectly fine, just a little boring.
+Enters prepared to cast Twofold Intent (target creature gets +1/+0 and gains double strike until end of turn). Double strike body; carries +1/+1 counters extremely well. Limited Level-Ups calls it "dangerous" and a top uncommon.
 
 **Spiritcall Enthusiast // Scrollboost** ({2}{W} // {1}{W}) — Rating: 4/10
 Creature — Cat Cleric // Sorcery. 3/3.
 Whenever one or more tokens you control enter, this creature becomes prepared to cast Scrollboost (one or two target creatures each get +2/+2 until end of turn). Prepared spell underwhelming but playable.
 
-**Summoned Dromedary** ({3}{W}) — Rating: 4/10
+**Summoned Dromedary** ({3}{W}) — Rating: 5/10
 Creature — Spirit Camel. 4/3. Vigilance.
-{1}{W}: Return this card from your graveyard to your hand (sorcery speed only). Vigilance creature; graveyard recursion enabler.
+{1}{W}: Return this card from your graveyard to your hand (sorcery speed only). Vigilance creature; graveyard recursion enabler. Offers late-game inevitability given few Pacifism-style effects in the format.
 
 **Harsh Annotation** ({1}{W}) — Rating: 1/10
 Instant.
@@ -90,17 +90,17 @@ Destroys target creature; its controller creates a 1/1 white and black Inkling t
 Instant.
 Costs {3} less to cast if it targets a tapped creature; destroys target creature. Decent common, may underperform in faster format.
 
-**Dig Site Inventory** ({W}) — Rating: 4/10
+**Dig Site Inventory** ({W}) — Rating: 3/10
 Sorcery. Flashback {W}.
-Puts a +1/+1 counter on target creature you control; it gains vigilance until end of turn. Two copies; enables repartee, flashback, graveyard triggers.
+Puts a +1/+1 counter on target creature you control; it gains vigilance until end of turn. Two copies; enables repartee, flashback, graveyard triggers. Limited Level-Ups grades it D+/C-: low impact unless you specifically need trigger enablers.
 
-**Eager Glyphmage** ({3}{W}) — Rating: 4/10
+**Eager Glyphmage** ({3}{W}) — Rating: 6/10
 Creature — Cat Cleric. 3/3.
-On ETB, creates a 1/1 white and black Inkling token with flying. Two bodies from one card is typically a good deal.
+On ETB, creates a 1/1 white and black Inkling token with flying. Two bodies from one card is typically a good deal. Limited Level-Ups "Banger" — Grade C+.
 
-**Elite Interceptor // Rejoinder** ({W} // {1}{W}) — Rating: 4/10
+**Elite Interceptor // Rejoinder** ({W} // {1}{W}) — Rating: 7/10
 Creature — Human Wizard // Sorcery. 1/2.
-Enters prepared to cast Rejoinder (tap or untap target creature, then draw a card). 1/1 with prepared spell; draw potential if survives.
+Enters prepared to cast Rejoinder (tap or untap target creature, then draw a card). 1/1 with prepared spell; draw potential if survives. Limited Level-Ups rates it potentially the best common in the set (Grade B), comparing it to Thraben Inspector.
 
 **Rapier Wit** ({1}{W}) — Rating: 4/10
 Instant.
@@ -114,13 +114,13 @@ Target creature gets +2/+2 and gains first strike until end of turn. Combat tric
 Creature — Djinn Bard. 3/3. Vigilance.
 Repartee — Whenever you cast an instant or sorcery that targets a creature, this creature gets +1/+1 until end of turn. Good stats with vigilance; repartee evasion.
 
-**Shattered Acolyte** ({1}{W}) — Rating: 3/10
+**Shattered Acolyte** ({1}{W}) — Rating: 4/10
 Creature — Dwarf Warlock. 2/2. Lifelink.
 {1}, Sacrifice this creature: Destroy target artifact or enchantment. 2/2 lifelinker; artifact/enchantment removal rider.
 
-**Stone Docent** ({1}{W}) — Rating: 3/10
+**Stone Docent** ({1}{W}) — Rating: 4/10
 Creature — Spirit Chimera. 3/1.
-{W}, Exile this card from your graveyard: Gain 2 life and surveil 1 (sorcery speed). 2-mana graveyard trigger enabler.
+{W}, Exile this card from your graveyard: Gain 2 life and surveil 1 (sorcery speed). 2-mana graveyard trigger enabler; solid at slowing the format down.
 
 **Ascendant Dustspeaker** ({4}{W}) — Rating: 2/10
 Creature — Orc Cleric. 3/4. Flying.
